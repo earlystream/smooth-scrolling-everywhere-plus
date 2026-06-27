@@ -1,0 +1,23 @@
+Smooth Scrolling Everywhere Plus Proprietary License 1.0
+
+Copyright © 2026 earlystream. All rights reserved.
+
+Smooth Scrolling Everywhere Plus contains software derived from Smooth Scrolling Everywhere, originally developed by shedaniel and distributed under the Apache License, Version 2.0.
+
+The Apache-licensed portions of this software remain governed by the Apache License, Version 2.0. Nothing in this proprietary license limits or removes any rights granted under the Apache License for those portions.
+
+This proprietary license applies only to original code, modifications, branding, documentation, textures, configuration systems, features, and other material legally owned by earlystream.
+
+The material covered exclusively by this proprietary license is closed-source software. You may download, install, and use an unmodified official build for personal, non-commercial use only.
+
+You may not redistribute, reupload, mirror, sell, sublicense, modify, publish modified builds, create unofficial ports or continuations, or attempt to recover proprietary source code, except where applicable law expressly permits otherwise.
+
+These restrictions do not apply to material governed by the Apache License, Version 2.0, or to other third-party material where such restrictions would conflict with the applicable third-party license.
+
+Official builds may only be distributed through project pages and services authorized by earlystream. Modpacks may reference the official Modrinth or CurseForge download through their normal dependency systems, but may not manually bundle or rehost proprietary portions of the JAR unless separately authorized.
+
+Third-party libraries, Minecraft, loader APIs, Apache-licensed code, and any CC0 or public-domain material remain governed by their respective terms. This proprietary license only covers material legally owned by earlystream.
+
+The software is provided “as is,” without warranty. To the maximum extent permitted by law, earlystream is not liable for damages arising from its use.
+
+All rights not expressly granted are reserved.

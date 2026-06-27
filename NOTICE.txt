@@ -1,0 +1,17 @@
+Smooth Scrolling Everywhere Plus
+
+Copyright © 2026 earlystream.
+
+This project contains modified and derived code from Smooth Scrolling Everywhere.
+
+Original project:
+https://github.com/shedaniel/SmoothScrollingEverywhere
+
+Original developer:
+shedaniel
+
+The original Smooth Scrolling Everywhere code is licensed under the Apache License, Version 2.0.
+
+Smooth Scrolling Everywhere Plus is an independent continuation and is not affiliated with or endorsed by the original developer.
+
+Files derived from the original project have been modified for newer Minecraft versions, updated mappings, new configuration options, compatibility changes, branding changes, and additional functionality.
